@@ -1,0 +1,66 @@
+.icon-place {
+    --icon: url("./icones/geo-alt-fill.svg");
+}
+
+.icon-phone {
+    --icon: url("./icones/telephone.svg");
+}
+
+.icon-email {
+    --icon: url("./icones/envelope.svg");
+}
+
+.icon-social {
+    --icon: url("./icones/person.svg");
+}
+
+.contact {
+    margin: 0;
+    padding: 0;
+}
+
+.contact h2 {
+    background-color: var(--color-title);
+    color: var(--color-title-section);
+    font-size: 10pt;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 20px 14px;
+    margin: 30px 14px 14px;
+}
+
+.contact-list {
+    list-style: none;
+    width: fit-content;
+    font-size: 10pt;
+    padding-left: 14px;
+}
+
+.contact-list li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 10px;
+}
+
+.contact-list li:first-of-type {
+    margin-top: 20px;
+}
+
+.contact-list li::before {
+    content: "";
+    width: 18px;
+    height: 20px;
+    margin: 10px;
+    /* stop shrinking the icons on contact list */
+    flex-shrink: 0;
+    background-color: var(--color-title);
+    mask-image: var(--icon);
+    mask-position: center;
+    mask-size: contain;
+    mask-repeat: no-repeat;
+}
+
+.contact-list a {
+    color: inherit;
+}

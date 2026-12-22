@@ -1,0 +1,33 @@
+.skills {
+    padding: 5px 18px;
+}
+
+.skills h2 {
+    background-color: var(--color-title);
+    color: var(--color-title-section);
+    font-size: 10pt;
+    text-align: left;
+    text-transform: uppercase;
+    padding: 20px 14px;
+    margin: 0 30px;
+}
+
+.skills-list {
+    font-size: 10pt;
+    font-family: Tahoma, sans-serif;
+}
+
+.skills-list h3,
+.skills-list p {
+    font-size: 10pt;
+    font-family: Tahoma, sans-serif;
+}
+
+.skills-list p {
+    padding: 5px;
+}
+
+.skills > .skills-list > li {
+    display: list-item;
+    list-style-type: "➢  ";
+}

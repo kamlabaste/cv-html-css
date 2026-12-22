@@ -1,0 +1,35 @@
+/* Variables */
+:root {
+    --color-title: #535353;
+    --color-title-section: #fff;
+    --color-left-side-bg: #f8e5d4;
+    --color-right-side-bg: #fff;
+}
+
+/* Page format: US Letter */
+@page {
+    size: letter;
+    margin: 0;
+}
+
+html {
+    font-family: Verdana, Tahoma, Helvetica, Arial, sans-serif;
+    background-color: grey;
+}
+
+body {
+    width: 8.5in;
+    margin: 0 auto;
+}
+
+/* Keep the background colors when saving as PDF */
+* {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+@media print {
+    html {
+        background: none;       /* no gray when printing */
+    }
+}

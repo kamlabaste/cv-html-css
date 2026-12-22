@@ -1,0 +1,20 @@
+.summary {
+    background-color: var(--color-title);
+    color: var(--color-title-section);
+    text-align: center;
+    padding: 10px;
+}
+
+.summary h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18pt;
+    margin: 20px;
+}
+
+.summary p {
+    font-family:  Tahoma, sans-serif;
+    font-size: 11pt;
+    font-weight: bold;
+    line-height: 1.5;
+    margin: 10px 30px;
+}

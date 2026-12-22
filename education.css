@@ -1,0 +1,52 @@
+.education {
+    padding: 5px 18px;
+}
+
+.education h2 {
+    background-color: var(--color-title);
+    color: var(--color-title-section);
+    font-size: 10pt;
+    text-align: left;
+    text-transform: uppercase;
+    padding: 20px 14px;
+    margin: 0 30px;
+}
+
+.education-list::before {
+    content: "";
+    display: block;
+    width: 14px;
+    height: 14px;
+    /* this section below positions the arrow image on the line */
+    margin-left: -8px;
+    margin-top: -5px;
+    background-color: var(--color-title);
+    mask-image: url("./icones/caret-up-fill.svg");
+    mask-size: contain;
+    mask-repeat: no-repeat;
+}
+
+.education-list {
+    display: flex;
+    flex-direction: column;
+    font-family: Tahoma, sans-serif;
+    list-style: none;
+    border-left: 2px solid var(--color-title);  /* this border represent the vertical line for the arrow part */
+    padding-left: 0;                            /* position the <ul> for the arrow to be aligned on the grey line */
+    margin: 0;
+}
+
+.education-list h3,
+.education-list p {
+    font-size: 10pt;
+    margin: 4px;
+}
+
+.education-list li {
+    padding-left: 30px;
+    margin: 5px 0 ;
+}
+
+.education-list p:last-of-type {
+    font-style: italic;
+}

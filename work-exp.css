@@ -1,0 +1,42 @@
+.work-exp h2 {
+    background-color: var(--color-title);
+    color: var(--color-title-section);
+    font-size: 10pt;
+    text-align: left;
+    text-transform: uppercase;
+    padding: 20px 14px;
+    margin: 10px 14px 0;
+}
+
+.work-exp-list {
+    display: flex;
+    flex-direction: column;
+    margin: 0 14px 14px;
+}
+
+.work-exp-list h3 {
+    margin: 8px 0 0 20px;
+    font-size: 11pt;
+}
+
+.work-exp-list p:first-of-type {
+    background-color: #f0f0f0;
+    padding: 20px 14px;
+    margin: 0 0 25px;
+    font-size: 10pt;
+}
+
+.work-exp-list p:last-of-type {
+    font-style: italic;
+    margin: 0 20px 0;
+    font-size: 11pt;
+}
+
+.tasks-list {
+    list-style-type: square;
+    font-size: 10pt;
+}
+
+.tasks-list li {
+    margin: 0 0 5px 0;
+}
