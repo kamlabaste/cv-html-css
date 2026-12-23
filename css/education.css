@@ -21,7 +21,7 @@
     margin-left: -8px;
     margin-top: -5px;
     background-color: var(--color-title);
-    mask-image: url("./icons/caret-up-fill.svg");
+    mask-image: url("/icons/caret-up-fill.svg");
     mask-size: contain;
     mask-repeat: no-repeat;
 }
