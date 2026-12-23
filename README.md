@@ -1,10 +1,10 @@
 # cv-html-CSS
 
-Un CV web minimaliste développé en HTML et CSS.
+A minimalist web resume built with HTML et CSS.
 
-## À propos de ce dépôt
+## About this repository
 
-**Comme template :** une base facile à réutiliser. Pas d'interface graphique.
-Comment le faire ? Cloner le dépôt et remplacer le contenu des sections par vos propres informations.
-**Pour apercevoir le rendu dans votre navigateur :** N'importe quel outils comme **Live server** fera l'affaire ou simplement
-ouvrir le fichier 'index.html'.
+**As a template :** an easy-to-reuse starting point. No graphical interface.
+How to use it ? clone the repository and replace the content of each section with your own information.
+
+**To preview it in your browser : ** any tool such as **Live Server** will do, or simply open the `index.html` file.
