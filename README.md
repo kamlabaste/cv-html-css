@@ -1,4 +1,4 @@
-# cv-html-CSS
+# cv-html-css
 
 A minimalist web resume built with HTML et CSS.
 
