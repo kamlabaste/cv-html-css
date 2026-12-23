@@ -14,6 +14,10 @@
     --icon: url("./icones/person.svg");
 }
 
+.icon-github {
+    --icon: url("./icones/github.svg");
+}
+
 .contact {
     margin: 0;
     padding: 0;
@@ -31,9 +35,10 @@
 
 .contact-list {
     list-style: none;
-    width: fit-content;
     font-size: 10pt;
-    padding-left: 14px;
+    /* position the elements of the contact column in the middle */
+    padding: 0;
+    margin: 0 14px;
 }
 
 .contact-list li {
@@ -43,17 +48,13 @@
     margin: 20px 10px;
 }
 
-.contact-list li:first-of-type {
-    margin-top: 20px;
-}
-
 .contact-list li::before {
     content: "";
     width: 18px;
     height: 20px;
     margin: 10px;
-    /* stop shrinking the icons on contact list */
-    flex-shrink: 0;
+    
+    flex-shrink: 0;             /* stop shrinking the icons on contact list */
     background-color: var(--color-title);
     mask-image: var(--icon);
     mask-position: center;

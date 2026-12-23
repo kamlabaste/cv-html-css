@@ -1,5 +1,5 @@
 .education {
-    padding: 5px 18px;
+    padding: 5px 18px 0;
 }
 
 .education h2 {
@@ -29,11 +29,13 @@
 .education-list {
     display: flex;
     flex-direction: column;
-    font-family: Tahoma, sans-serif;
     list-style: none;
-    border-left: 2px solid var(--color-title);  /* this border represent the vertical line for the arrow part */
-    padding-left: 0;                            /* position the <ul> for the arrow to be aligned on the grey line */
+    border-left: 2px solid var(--color-title);
+    /* this border represent the vertical line for the arrow part */
+    padding-left: 0;
+    /* position the <ul> for the arrow to be aligned on the grey line */
     margin: 0;
+    padding-bottom: 8px;
 }
 
 .education-list h3,
@@ -44,7 +46,7 @@
 
 .education-list li {
     padding-left: 30px;
-    margin: 5px 0 ;
+    margin: 5px 0;
 }
 
 .education-list p:last-of-type {

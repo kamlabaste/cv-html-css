@@ -1,3 +1,7 @@
+.work-exp {
+    padding: 0;
+}
+
 .work-exp h2 {
     background-color: var(--color-title);
     color: var(--color-title-section);
