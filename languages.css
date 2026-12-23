@@ -9,7 +9,7 @@
     text-align: center;
     text-transform: uppercase;
     padding: 20px 14px;
-    margin: 0 15px 25px;
+    margin: 30px 15px 25px;
 }
 
 .languages ul {
@@ -31,7 +31,7 @@
     height: 24px;
     margin: 0 80px 10px;                       /* margin to move left-right the "-" icon, and between the "-" and the text below */
     background-color: rgb(252, 252, 252);
-    mask-image: url("./icones/dash-lg.svg");
+    mask-image: url("./icons/dash-lg.svg");
     mask-size: contain;
     mask-repeat: no-repeat;
 }

@@ -1,21 +1,21 @@
 .icon-place {
-    --icon: url("./icones/geo-alt-fill.svg");
+    --icon: url("./icons/geo-alt-fill.svg");
 }
 
 .icon-phone {
-    --icon: url("./icones/telephone.svg");
+    --icon: url("./icons/telephone.svg");
 }
 
 .icon-email {
-    --icon: url("./icones/envelope.svg");
+    --icon: url("./icons/envelope.svg");
 }
 
 .icon-social {
-    --icon: url("./icones/person.svg");
+    --icon: url("./icons/person.svg");
 }
 
 .icon-github {
-    --icon: url("./icones/github.svg");
+    --icon: url("./icons/github.svg");
 }
 
 .contact {
